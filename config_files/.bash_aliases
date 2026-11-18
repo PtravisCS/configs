@@ -43,4 +43,5 @@ alias less='less -N -S -#.2'
 alias o='xdg-open'
 alias netstat='ss -ltpn'
 alias code.='code .'
-alias butane='podman run --rm --interactive --security-opt label=disable --volume "${PWD}:/pwd" --workdir /pwd quay.io/coreos/butane:release'
+alias butane="podman run --rm -v "$(pwd):/files" -i quay.io/coreos/butane:latest --files-dir /files"
+alias upgrade="sudo apt update && sudo apt upgrade"
