@@ -1,0 +1,14 @@
+QTabBar {
+	background: #282828;
+	opacity: 0.3;
+}
+
+QTabBar::tab {
+	color: #ebdbb2;
+	opacity: 0.3;
+}
+
+QTabBar::tab::selected {
+	background: #3c3836;
+	opacity: 0.3;
+}
